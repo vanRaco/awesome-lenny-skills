@@ -63,10 +63,10 @@ The script follows a structured pipeline to turn raw text into structured Markdo
 
 ### Using Smarter Models
 
-If you find the extraction isn't nuanced enough, you can switch to more powerful models (like Claude 3.5 Sonnet or GPT-4o) via the command line:
+If you find the extraction isn't nuanced enough, you can switch to more powerful models (like Claude 4.5 Sonnet or GPT-5.2) via the command line:
 
 ```bash
-python3 script_name.py --model anthropic/claude-3.5-sonnet
+python3 script_name.py --model anthropic/claude-4.5-sonnet
 
 ```
 
